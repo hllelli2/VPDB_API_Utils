@@ -1,13 +1,21 @@
 [project]
-name = "placeholder_project_name"
+name = "VPDB_API_Utils"
 version = "0.0.1"
-description = "Your project description here"
+description = "Scripts and utilities for working with the VPDB API"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Luc Elliott", email = "luc1997@liverpool.ac.uk" }]
 dependencies = [
-  # dependencies go here
+  "aiofiles",
+  "aiohttp",
+  "click",
+  "pandas",
+  "pandas-stubs",
+  "polars",
+  "pyarrow",
+  "typer",
+  "types-aiofiles",
 ]
 
 [dependency-groups]
@@ -19,6 +27,7 @@ dev = [
   "mypy",
   "pydantic[mypy]",
   "pytest",
+  "pytest-asyncio",
   "pytest-cov",
   "pytest-pretty",
   "ruff",

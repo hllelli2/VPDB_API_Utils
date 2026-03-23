@@ -151,7 +151,7 @@ def mypy_check(session):
 @nox.session(python=PYTHON_VERSION)
 def tomlsort_check(session):
     uv(session, "sync", "--group", "dev")
-    tomls = [str(p) for p in Path(".").rglob("*.toml") if ".venv" not in p.parts]
+    tomls = [str(p) for p in Path(".").rglob("*.toml") if ".venv" not in p.parts and ".nox" not in p.parts]
     session.run("tombi", "lint", *tomls, external=True)
     session.run("tombi", "format", *tomls, "--check", external=True)
 
