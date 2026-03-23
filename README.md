@@ -1,5 +1,22 @@
-# PythonProjectTemplate
-Template for Python projects
+# VPDB_API_Utils
+Scripts and utilities for fetching data from the VEuPathDB API.
+
+## Example script usage
+
+I use uv to run the scripts in this project but you can also run them with python directly, as long as you have the dependencies installed from the pyproject.toml file.
+
+```bash
+uv run VPDB_API_Utils/scripts/downloadPDOrganism.py "Trypanosoma brucei brucei TREU927" output.tsv
+```
+
+This command will fetch data for the specified organism and save it to `output.tsv`. You can replace the organism name and output file path as needed.
+
+```bash
+uv run VPDB_API_Utils/scripts/downloadAllPDsPMID.py PMID_genes.tsv
+```
+This command will fetch data for all organisms listed in the default input file (`data/organisms_full_082025.csv`) and save the results to `PMID_genes.tsv`. You can specify a different output file path and a custom input file if needed. Ensure it's in the same format as the default one.
+
+
 
 
 ### Development setup
